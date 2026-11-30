@@ -1,81 +1,132 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
-<head><meta name="google-site-verification" content="fDQGMrazUBKJ5y-OQ-ileGSYXjT2XNLx_jVr-olMMV0" />
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GAMING ZONE</title>
-    <link rel="stylesheet" href="style.css">
+<head>
+  <meta name="google-site-verification" content="fDQGMrazUBKJ5y-OQ-ileGSYXjT2XNLx_jVr-olMMV0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080a16">
+  <meta name="description" content="AMINMJ GAMING؛ دنیای بازی‌های ویدیویی، معرفی بازی‌ها و اخبار گیمینگ.">
+  <title>AMINMJ GAMING | دنیای بازی‌ها</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
 
-<header>
-    <h1 class="logo">aminmj GAMING</h1>
-
-    <nav>
-        <a href="#home" data-fa="خانه" data-en="Home">خانه</a>
-        <a href="#games" data-fa="بازی‌ها" data-en="Games">بازی‌ها</a>
-        <a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="AMINMJ GAMING">
+      <span class="brand-mark">A<span>M</span></span>
+      <span class="brand-name">AMINMJ <b>GAMING</b></span>
+    </a>
+    <nav class="main-nav" aria-label="منوی اصلی">
+      <a href="#home" data-fa="خانه" data-en="Home">خانه</a>
+      <a href="#games" data-fa="بازی‌ها" data-en="Games">بازی‌ها</a>
+      <a href="#about" data-fa="درباره ما" data-en="About">درباره ما</a>
     </nav>
+    <button class="language-btn" id="languageBtn" type="button">EN</button>
+  </header>
 
-    <button id="languageBtn">EN</button>
-</header>
-
-<section class="hero" id="home">
-    <div class="hero-content">
-        <h2 data-fa="به دنیای گیمینگ خوش آمدید"
-            data-en="WELCOME TO GAMING WORLD">
-            به دنیای گیمینگ خوش آمدید
-        </h2>
-
-        <p data-fa="جدیدترین بازی‌ها، اخبار و دنیای سرگرمی"
-           data-en="Latest Games, News and Entertainment">
-           جدیدترین بازی‌ها، اخبار و دنیای سرگرمی
-        </p>
-
-        <a href="#games" class="main-btn"
-           data-fa="مشاهده بازی‌ها"
-           data-en="Explore Games">
-           مشاهده بازی‌ها
-        </a>
-    </div>
-</section>
-
-<section class="games" id="games">
-    <h2 data-fa="بازی‌های محبوب"
-        data-en="POPULAR GAMES">بازی‌های محبوب</h2>
-
-    <div class="game-container">
-
-        <div class="game-card">
-            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg"
-                 alt="GTA V">
-            <h3>Grand Theft Auto V</h3>
-            <p>Open World | Action</p>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span><span data-fa="قلمرو گیمرها" data-en="THE GAMER ZONE">قلمرو گیمرها</span></div>
+        <h1 data-fa="بازی کن،<br>متفاوت تجربه کن." data-en="PLAY MORE,<br>EXPERIENCE DIFFERENTLY.">بازی کن،<br>متفاوت تجربه کن.</h1>
+        <p data-fa="به دنیای بازی‌های محبوب، ماجراجویی‌های فراموش‌نشدنی و هیجان بی‌پایان خوش آمدی." data-en="Welcome to a world of popular games, unforgettable adventures and endless excitement.">به دنیای بازی‌های محبوب، ماجراجویی‌های فراموش‌نشدنی و هیجان بی‌پایان خوش آمدی.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#games"><span data-fa="کشف بازی‌ها" data-en="EXPLORE GAMES">کشف بازی‌ها</span><span aria-hidden="true">↗</span></a>
+          <a class="text-btn" href="#about" data-fa="درباره سایت" data-en="ABOUT THE SITE">درباره سایت</a>
         </div>
-
-        <div class="game-card">
-            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2208920/header.jpg"
-                 alt="Assassin's Creed Valhalla">
-            <h3>Assassin's Creed Valhalla</h3>
-            <p>Adventure | Action</p>
+        <div class="hero-stats">
+          <div><strong>08+</strong><span data-fa="بازی منتخب" data-en="FEATURED GAMES">بازی منتخب</span></div>
+          <div><strong>∞</strong><span data-fa="ماجراجویی" data-en="ADVENTURES">ماجراجویی</span></div>
+          <div><strong>100%</strong><span data-fa="انرژی گیمینگ" data-en="GAMING ENERGY">انرژی گیمینگ</span></div>
         </div>
+      </div>
+      <div class="hero-art" aria-label="تصویر گیمینگ">
+        <div class="art-ring ring-a"></div><div class="art-ring ring-b"></div>
+        <div class="art-core"><span>AM</span><small>GAMING</small></div>
+        <div class="floating-tag tag-top">LEVEL UP <b>↗</b></div>
+        <div class="floating-tag tag-bottom">NEXT<br><b>GEN</b></div>
+        <div class="art-cross">✣</div>
+      </div>
+      <div class="hero-bottom-line"><span>AMINMJ GAMING</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
 
-        <div class="game-card">
-            <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1593500/header.jpg"
-                 alt="God of War">
-            <h3>God of War</h3>
-            <p>Action | Adventure</p>
+    <section class="games-section section-wrap" id="games">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker" data-fa="انتخاب سردبیر" data-en="EDITOR'S PICKS">انتخاب سردبیر</span>
+          <h2 data-fa="بازی‌های <em>منتخب</em>" data-en="FEATURED <em>GAMES</em>">بازی‌های <em>منتخب</em></h2>
         </div>
+        <p data-fa="ماجراجویی بعدی خودت را پیدا کن." data-en="Find your next adventure.">ماجراجویی بعدی خودت را پیدا کن.</p>
+      </div>
 
-    </div>
-</section>
+      <div class="game-tools">
+        <label class="search-box"><span>⌕</span><input id="gameSearch" type="search" placeholder="جست‌وجوی بازی..." data-placeholder-fa="جست‌وجوی بازی..." data-placeholder-en="Search games..."></label>
+        <div class="filter-group" aria-label="فیلتر بازی‌ها">
+          <button class="filter-btn active" data-filter="all" data-fa="همه" data-en="All">همه</button>
+          <button class="filter-btn" data-filter="action" data-fa="اکشن" data-en="Action">اکشن</button>
+          <button class="filter-btn" data-filter="adventure" data-fa="ماجراجویی" data-en="Adventure">ماجراجویی</button>
+          <button class="filter-btn" data-filter="racing" data-fa="رانندگی" data-en="Racing">رانندگی</button>
+        </div>
+      </div>
 
-<footer id="about">
-    <h2>GAMING ZONE</h2>
-    <p>© 2026 Gaming Zone - All Rights Reserved</p>
-</footer>
+      <div class="game-grid" id="gameGrid">
+        <article class="game-card" data-category="action" data-title="Grand Theft Auto V">
+          <div class="game-image"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg" alt="Grand Theft Auto V" loading="lazy"><span class="game-number">01</span><span class="game-type">OPEN WORLD</span></div>
+          <div class="game-info"><div><h3>Grand Theft Auto V</h3><p data-fa="جهان‌باز · اکشن" data-en="Open World · Action">جهان‌باز · اکشن</p></div><span class="card-arrow">↗</span></div>
+        </article>
+        <article class="game-card" data-category="adventure action" data-title="Assassin's Creed Valhalla">
+          <div class="game-image"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2208920/header.jpg" alt="Assassin's Creed Valhalla" loading="lazy"><span class="game-number">02</span><span class="game-type">ADVENTURE</span></div>
+          <div class="game-info"><div><h3>Assassin's Creed Valhalla</h3><p data-fa="ماجراجویی · اکشن" data-en="Adventure · Action">ماجراجویی · اکشن</p></div><span class="card-arrow">↗</span></div>
+        </article>
+        <article class="game-card" data-category="action adventure" data-title="God of War">
+          <div class="game-image"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1593500/header.jpg" alt="God of War" loading="lazy"><span class="game-number">03</span><span class="game-type">ACTION</span></div>
+          <div class="game-info"><div><h3>God of War</h3><p data-fa="اکشن · ماجراجویی" data-en="Action · Adventure">اکشن · ماجراجویی</p></div><span class="card-arrow">↗</span></div>
+        </article>
+        <article class="game-card" data-category="action adventure" data-title="Red Dead Redemption 2">
+          <div class="game-image"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1174180/header.jpg" alt="Red Dead Redemption 2" loading="lazy"><span class="game-number">04</span><span class="game-type">OPEN WORLD</span></div>
+          <div class="game-info"><div><h3>Red Dead Redemption 2</h3><p data-fa="جهان‌باز · ماجراجویی" data-en="Open World · Adventure">جهان‌باز · ماجراجویی</p></div><span class="card-arrow">↗</span></div>
+        </article>
+        <article class="game-card" data-category="action adventure" data-title="Cyberpunk 2077">
+          <div class="game-image"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1091500/header.jpg" alt="Cyberpunk 2077" loading="lazy"><span class="game-number">05</span><span class="game-type">SCI-FI RPG</span></div>
+          <div class="game-info"><div><h3>Cyberpunk 2077</h3><p data-fa="نقش‌آفرینی · جهان‌باز" data-en="RPG · Open World">نقش‌آفرینی · جهان‌باز</p></div><span class="card-arrow">↗</span></div>
+        </article>
+        <article class="game-card" data-category="action adventure" data-title="Elden Ring">
+          <div class="game-image"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg" alt="Elden Ring" loading="lazy"><span class="game-number">06</span><span class="game-type">FANTASY</span></div>
+          <div class="game-info"><div><h3>Elden Ring</h3><p data-fa="فانتزی · نقش‌آفرینی" data-en="Fantasy · RPG">فانتزی · نقش‌آفرینی</p></div><span class="card-arrow">↗</span></div>
+        </article>
+        <article class="game-card" data-category="action adventure" data-title="Marvel's Spider-Man Remastered">
+          <div class="game-image"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1817070/header.jpg" alt="Marvel's Spider-Man Remastered" loading="lazy"><span class="game-number">07</span><span class="game-type">SUPERHERO</span></div>
+          <div class="game-info"><div><h3>Marvel's Spider-Man Remastered</h3><p data-fa="اکشن · ابرقهرمانی" data-en="Action · Superhero">اکشن · ابرقهرمانی</p></div><span class="card-arrow">↗</span></div>
+        </article>
+        <article class="game-card" data-category="racing" data-title="Forza Horizon 5">
+          <div class="game-image"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1551360/header.jpg" alt="Forza Horizon 5" loading="lazy"><span class="game-number">08</span><span class="game-type">RACING</span></div>
+          <div class="game-info"><div><h3>Forza Horizon 5</h3><p data-fa="مسابقه‌ای · جهان‌باز" data-en="Racing · Open World">مسابقه‌ای · جهان‌باز</p></div><span class="card-arrow">↗</span></div>
+        </article>
+      </div>
+      <p class="no-results" id="noResults" hidden data-fa="بازی‌ای با این مشخصات پیدا نشد." data-en="No games found.">بازی‌ای با این مشخصات پیدا نشد.</p>
+    </section>
 
-<script src="script.js"></script>
+    <section class="about-section section-wrap" id="about">
+      <div class="about-orb">AM<span>✦</span></div>
+      <div class="about-copy">
+        <span class="section-kicker" data-fa="درباره پروژه" data-en="ABOUT THE PROJECT">درباره پروژه</span>
+        <h2>AMINMJ <em>GAMING</em></h2>
+        <p data-fa="یک گوشه اختصاصی برای عاشقان بازی‌های ویدیویی؛ جایی برای کشف بازی‌های جذاب، مرور سبک‌های مختلف و دنبال کردن دنیای گیمینگ." data-en="A dedicated corner for video game fans: discover exciting titles, explore different genres and enjoy the gaming world.">یک گوشه اختصاصی برای عاشقان بازی‌های ویدیویی؛ جایی برای کشف بازی‌های جذاب، مرور سبک‌های مختلف و دنبال کردن دنیای گیمینگ.</p>
+        <a href="#home" class="text-btn" data-fa="بازگشت به بالا ↑" data-en="BACK TO TOP ↑">بازگشت به بالا ↑</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#home">AMINMJ <b>GAMING</b></a>
+    <p data-fa="ساخته‌شده برای عاشقان بازی" data-en="Made for the love of gaming">ساخته‌شده برای عاشقان بازی</p>
+    <span>© 2026 AMINMJ GAMING</span>
+  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
