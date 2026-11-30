@@ -36,3 +36,22 @@ html[dir="ltr"] .eyebrow{justify-content:flex-start}
 @media(max-width:1000px){.hero{padding-left:7%;padding-right:7%}.game-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-wrap{padding:75px 7%}}
 @media(max-width:700px){.site-header{height:auto;min-height:75px;padding:14px 5%;flex-wrap:wrap}.brand-name{font-size:14px}.main-nav{order:3;width:100%;justify-content:center;gap:25px;padding:7px 0 2px}.hero{grid-template-columns:1fr;padding:65px 7% 75px;text-align:center}.hero-content{margin:auto}.eyebrow,.hero-actions{justify-content:center}.hero h1{font-size:48px}.hero-content>p{margin:auto}.hero-art{height:300px;max-width:420px;width:100%;margin:auto}.ring-a{width:260px;height:260px}.ring-b{width:210px;height:290px}.art-core{width:160px;height:160px}.art-core span{font-size:55px}.hero-stats{justify-content:center;gap:25px;margin-top:40px}.hero-bottom-line{left:5%;right:5%;font-size:8px}.section-heading{align-items:flex-start;flex-direction:column;gap:10px}.section-heading h2{font-size:30px}.game-tools{align-items:stretch;flex-direction:column}.search-box{width:100%}.filter-group{justify-content:center}.game-image{height:135px}.about-section{flex-direction:column;gap:45px;text-align:center}.about-orb{width:170px;height:170px;flex-basis:170px;font-size:42px}.about-copy h2{font-size:29px}.site-footer{flex-direction:column;justify-content:center;text-align:center;gap:10px}}
 @media(max-width:420px){.game-grid{grid-template-columns:1fr}.game-image{height:175px}.hero h1{font-size:41px}.hero-stats{gap:17px}.hero-stats strong{font-size:19px}}
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    direction: rtl;
+    text-align: right;
+}
+
+h1, h2, h3, p {
+    direction: rtl;
+    text-align: right;
+    line-height: 1.8;
+}
+
+button, input {
+    font-family: inherit;
+}
+
+html {
+    scroll-behavior: smooth;
+}
