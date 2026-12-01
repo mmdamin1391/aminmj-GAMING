@@ -55,3 +55,9 @@ button, input {
 html {
     scroll-behavior: smooth;
 }
+.brand img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+    display: block;
+}
